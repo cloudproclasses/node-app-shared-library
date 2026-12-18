@@ -65,7 +65,7 @@ pipeline {
                         appName: APP_NAME,
                         image: IMAGE,
                         tag: TAG,
-                        hostPort: '8080',
+                        hostPort: '8081',
                         containerPort: '3000'
                     )
                 }
