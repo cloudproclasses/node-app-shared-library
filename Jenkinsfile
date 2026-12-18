@@ -6,7 +6,7 @@ pipeline {
 
     environment {
         APP_NAME = 'node-app'
-        IMAGE = 'yourusername/node-app'
+        IMAGE = 'haroonf8/node-app'
         TAG = "${BUILD_NUMBER}"
     }
 
